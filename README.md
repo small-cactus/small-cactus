@@ -1,13 +1,14 @@
 # Anthony Hayward
 
-Software engineer at Sourcetoad. I build AI systems, mobile apps, and full-stack products, and I ship them.
+Software engineer at Sourcetoad in Tampa, FL. I build consumer iOS apps, applied computer vision systems, and full-stack AI tools, and ship them end to end.
 
-**Shipped work:**
-- **Production computer vision:** sole engineer on an occupancy-tracking system for a high-volume Clearwater Beach rental operation: about 1,000 units, occupancy checks cut from about two hours to about two minutes, and a 17%+ lift in daily rental revenue.
-- **[MacroScan](https://www.anthony-hayward.com):** AI nutrition scanner on the iOS App Store. React Native, Expo, camera-first analysis, multi-provider AI routing, and subscriptions.
-- **[M.I.L.E.S](https://github.com/small-cactus/M.I.L.E.S):** open-source agentic voice assistant with 233 GitHub stars. Persistent memory, tool orchestration, and a custom wake-word model trained on 50,000 samples with local inference.
-- **memorium:** local-first visual memory assistant with continuous capture, OCR, and embedding-backed semantic and voice search.
+**Selected work:**
+- **[Pier 60 (Clearwater Beach)](https://www.anthony-hayward.com/#pier-60):** Sole engineer on a live 4-camera occupancy system covering ~1,000 beachfront rentals, cutting full checks from ~2 hours to 2 minutes including staff review (Node/FFmpeg, Python/PyTorch YOLO & RF-DETR, Electron, Windows installer).
+- **[Fuel Up](https://apps.apple.com/us/app/cheap-gas-prices-fuel-up/id6759831421)** ([code](https://github.com/small-cactus/Fuel-Up)): Live iOS gas-price app tracking 144,000 U.S. stations (React Native/Expo, Swift MapKit & SwiftUI widgets, Postgres, Cloudflare Workers/R2, Python price-spike alerts).
+- **[MacroScan](https://github.com/small-cactus/MacroScan)** ([screenshots](https://www.anthony-hayward.com/#macroscan)): AI meal-photo calorie and macro scanner. v1 (React Native, Claude/OpenAI/Gemini) reached 2,037 downloads and 132 paid renewals on the App Store before I rebuilt v2 natively in SwiftUI with CoreML vision models, ARKit LiDAR, Metal, and a Cloudflare Worker VLM + USDA lookup (currently in TestFlight).
+- **[M.I.L.E.S.](https://github.com/small-cactus/M.I.L.E.S):** Open-source Python LLM voice assistant (237 GitHub stars) with tool orchestration and an offline wake-word model trained on 50,000 synthetic samples.
+- **[Twistie](https://twistie.app/roads/):** Driving-road discovery map and SwiftUI app ranking winding roads with regional data compression (Florida pack reduced from 630 MB to 5.36 MB).
 
-**Stack:** Python, TypeScript, React, React Native, Node.js, PyTorch, OpenCV, Tauri, Supabase, Firebase, SQL
+**Stack:** Python, TypeScript, Swift, SwiftUI, React, React Native, Vue, Laravel, PostgreSQL, PyTorch, CoreML, OpenCV, Cloudflare Workers/R2, AWS, Rust
 
-**Freelance:** I take scoped projects in AI features, React Native apps, and full-stack web. Portfolio and contact: [anthony-hayward.com](https://www.anthony-hayward.com)
+**Portfolio & contact:** [anthony-hayward.com](https://www.anthony-hayward.com)
